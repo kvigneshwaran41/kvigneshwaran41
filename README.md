@@ -1,16 +1,25 @@
-## Hi there 👋
+# K. VIGNESHWARAN
 
-<!--
-**kvigneshwaran41/kvigneshwaran41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Contemporary Indian Painter
 
-Here are some ideas to get you started:
+I am a contemporary Indian painter based in Chennai, working in abstract acrylic painting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My practice explores inner states through the **Mind Series** — meditation, silence, peace, stillness and movement.
+
+### Mind and Motion
+
+My current body of work, **MIND AND MOTION**, continues this exploration of the mind in stillness and in motion.
+
+---
+
+### Visit
+
+- **Website:** https://www.kvigneshwaran.in
+- **Blog:** https://blog.kvigneshwaran.in
+- **Instagram:** https://www.instagram.com/kvigneshwaran41
+- **YouTube:** https://www.youtube.com/@kvigneshwaran41
+- **LinkedIn:** https://www.linkedin.com/in/kvigneshwaran41
+
+---
+
+*Chennai, India*
